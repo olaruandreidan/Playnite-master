@@ -356,6 +356,9 @@
     <None Include="Themes\Fullscreen\Default\Images\applogo_clean.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
+    <None Include="Themes\Fullscreen\Default\Images\applogo_clean_arcub.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
     <None Include="Themes\Fullscreen\Default\DescriptionView.html">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>

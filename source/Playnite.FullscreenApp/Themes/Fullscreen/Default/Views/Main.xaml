@@ -36,7 +36,7 @@
                                     <ColumnDefinition Width="100" />
                                 </Grid.ColumnDefinitions>
 
-                                <FilterPresetSelector x:Name="PART_FilterPresetSelector" Grid.Column="1" Margin="0,0,50,0" />
+                                <FilterPresetSelector x:Name="PART_FilterPresetSelector" Grid.Column="1" Margin="0,0,50,0" Visibility="Collapsed" />
 
                                 <ContentControl x:Name="PART_ElemBatteryStatus" Focusable="False" FontSize="42"
                                             VerticalAlignment="Center" Margin="10,0,10,0"
@@ -66,11 +66,11 @@
                                     </ContentControl.Style>
                                 </ContentControl>
 
-                                <TextBlock x:Name="PART_TextBatteryPercentage" Style="{DynamicResource TextBlockBaseStyle}"
+                                <TextBlock x:Name="PART_TextBatteryPercentage" Style="{DynamicResource TopBarTextStyle}"
                                        VerticalAlignment="Center" Margin="0,0,20,0"
                                        Grid.Column="3"/>
 
-                                <TextBlock x:Name="PART_TextClock" Style="{DynamicResource TextBlockBaseStyle}"
+                                <TextBlock x:Name="PART_TextClock" Style="{DynamicResource TopBarTextStyle}"
                                        VerticalAlignment="Center" Margin="20,0,20,0"
                                        Grid.Column="4"/>
 
@@ -111,11 +111,11 @@
 
                                 <ButtonEx x:Name="PART_ButtonMainMenu" VerticalAlignment="Center"
                                           Style="{DynamicResource ButtonTopMenu}"
-                                          Margin="10,0,10,0" Height="48" MinWidth="48"
+                                          Margin="10,0,10,0" Height="96" MinWidth="96"
                                           Grid.Column="7">
                                     <Button.Content>
                                         <Image RenderOptions.BitmapScalingMode="Fant" Margin="2"
-                                           Source="{ThemeFile 'Images/applogo_clean.png'}" />
+                                           Source="{ThemeFile 'Images/applogo_clean_arcub.png'}" />
                                     </Button.Content>
                                 </ButtonEx>
                             </Grid>
@@ -193,11 +193,11 @@
                                             Margin="0,15,0,0">
                                     <TextBlock  FontSize="18"                                                
                                                 TextAlignment="Center"
-                                                Style="{DynamicResource TextBlockBaseStyle}"
+                                                Style="{DynamicResource BottomBarButtonTextStyle}"
                                                 Text="{DynamicResource LOCGameListSearchResults}"/>
-                                    <TextBlock  Foreground="White"
+                                    <TextBlock
                                                 TextAlignment="Center"
-                                                Style="{DynamicResource TextBlockBaseStyle}"
+                                                Style="{DynamicResource BottomBarButtonTextStyle}"
                                                 Text="{Binding AppSettings.Fullscreen.FilterSettings.Name}"/>
                                 </StackPanel>
 
@@ -205,14 +205,14 @@
                                        FontSize="20"
                                        VerticalAlignment="Center" HorizontalAlignment="Stretch"
                                        TextAlignment="Center"
-                                       Style="{DynamicResource TextBlockBaseStyle}"
+                                       Style="{DynamicResource BottomBarButtonTextStyle}"
                                        Text="{DynamicResource LOCGameListExtraFiltered}"/>
 
                                 <StackPanel x:Name="PART_ElemProgressIndicator" Orientation="Horizontal"
                                         Grid.Column="3" VerticalAlignment="Center">
                                     <TextBlock x:Name="PART_TextProgressTooltip" 
                                            Margin="0,0,15,0" FontSize="20" VerticalAlignment="Center"
-                                           Style="{DynamicResource TextBlockBaseStyle}"/>
+                                           Style="{DynamicResource BottomBarButtonTextStyle}"/>
                                     <ContentControl Style="{DynamicResource ProgressIndicator}" Focusable="False"
                                                 Height="38" Width="38" VerticalAlignment="Center" />
                                 </StackPanel>

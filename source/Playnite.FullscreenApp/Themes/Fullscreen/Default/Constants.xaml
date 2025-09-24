@@ -77,4 +77,5 @@
 
     <SolidColorBrush x:Key="TopBottomBarTextBrush" Color="#027dee" />
     <SolidColorBrush x:Key="MainViewTextBrush" Color="#ffda02" />
+    <SolidColorBrush x:Key="ButtonPromptBrush" Color="#ea502e" />
 </ResourceDictionary>

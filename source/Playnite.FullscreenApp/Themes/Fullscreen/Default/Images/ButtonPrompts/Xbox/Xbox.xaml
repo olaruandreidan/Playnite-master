@@ -28,7 +28,7 @@
     <DataTemplate x:Key="ButtonPromptY">
         <Viewbox>
             <TextBlock FontFamily="{DynamicResource FontXboxOneController}"
-                        Foreground="{DynamicResource TextBrush}"
+                        Foreground="{DynamicResource ButtonPromptBrush}"
                         Text="u" />
         </Viewbox>
     </DataTemplate>
@@ -92,7 +92,7 @@
     <DataTemplate x:Key="ButtonPromptRS">
         <Viewbox>
             <TextBlock FontFamily="{DynamicResource FontXboxOneController}"
-                        Foreground="{DynamicResource TextBrush}"
+                        Foreground="{DynamicResource ButtonPromptBrush}"
                         Text="x" />
         </Viewbox>
     </DataTemplate>

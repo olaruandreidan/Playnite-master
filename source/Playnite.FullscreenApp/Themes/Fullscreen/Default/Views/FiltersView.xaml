@@ -118,7 +118,7 @@
         <Setter Property="Template">
             <Setter.Value>
                 <ControlTemplate TargetType="{x:Type Filters}">
-                    <Border Background="{DynamicResource OverlayMenuBackgroundBrush}"
+                    <Border Background="{DynamicResource MainBackgourndBrush}"
                             MinWidth="{DynamicResource FilterPanelWidth}">
                         <ItemsControlEx x:Name="PART_ItemsHost" Focusable="False"
                                         KeyboardNavigation.DirectionalNavigation="Once">
