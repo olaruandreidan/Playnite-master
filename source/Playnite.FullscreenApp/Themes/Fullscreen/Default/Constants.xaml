@@ -35,27 +35,28 @@
     <sys:Double x:Key="FilterPanelWidth">300</sys:Double>
     
     <Style x:Key="TextBlockBaseStyle" TargetType="TextBlock">
-        <Setter Property="FontSize" Value="{DynamicResource FontSize}" />
-        <Setter Property="FontFamily" Value="{DynamicResource FontTitilliumWebLight}" />
-        <Setter Property="Foreground" Value="{DynamicResource TextBrush}" />
+        <Setter Property="FontSize" Value="24" />
+        <Setter Property="FontFamily" Value="TitilliumWeb-Regular" />
+        <Setter Property="Foreground" Value="{DynamicResource MainViewTextBrush}" />
     </Style>
 
-    <RadialGradientBrush x:Key="MainBackgourndBrush" GradientOrigin="0.5,0.1" Center="0.5,0.2" RadiusX="0.5" RadiusY="0.7">
-        <RadialGradientBrush.GradientStops>
-            <GradientStop Color="#FF091F51" Offset="0" />
-            <GradientStop Color="#FF0B1027" Offset="1.0" />
-        </RadialGradientBrush.GradientStops>
-    </RadialGradientBrush>
+    <Style x:Key="TopBarTextStyle" TargetType="TextBlock">
+        <Setter Property="FontSize" Value="24" />
+        <Setter Property="FontFamily" Value="TitilliumWeb-Regular" />
+        <Setter Property="Foreground" Value="{DynamicResource TopBottomBarTextBrush}" />
+    </Style>
 
-    <LinearGradientBrush x:Key="TopBarBackgroundBrush" StartPoint="-0.5,0.5" EndPoint="1,0.5" >
-        <GradientStop Color="#FF091F51" Offset="0"/>
-        <GradientStop Color="#AA0B1027" Offset="1.0"/>
-    </LinearGradientBrush>
+    <Style x:Key="BottomBarButtonTextStyle" TargetType="TextBlock">
+        <Setter Property="FontSize" Value="24" />
+        <Setter Property="FontFamily" Value="TitilliumWeb-Regular" />
+        <Setter Property="Foreground" Value="{DynamicResource TopBottomBarTextBrush}" />
+    </Style>
 
-    <LinearGradientBrush x:Key="BottomBarBackgroundBrush" StartPoint="-0.5,0.5" EndPoint="1.5,1" >
-        <GradientStop Color="#FF091F51" Offset="0"/>
-        <GradientStop Color="#AA0B1027" Offset="1.0"/>
-    </LinearGradientBrush>
+    <SolidColorBrush x:Key="MainBackgourndBrush" Color="#3000f9" />
+
+    <SolidColorBrush x:Key="TopBarBackgroundBrush" Color="#f5a9ff" />
+
+    <SolidColorBrush x:Key="BottomBarBackgroundBrush" Color="#f5a9ff" />
 
     <LinearGradientBrush x:Key="OverlayMenuBackgroundBrush" StartPoint="0.5,0" EndPoint="0.5,1.5" >
         <GradientStop Color="#FF091F51" Offset="0"/>
@@ -73,4 +74,7 @@
     </LinearGradientBrush>
     
     <SolidColorBrush x:Key="WarningBrush" Color="#ff6b6b" />
+
+    <SolidColorBrush x:Key="TopBottomBarTextBrush" Color="#027dee" />
+    <SolidColorBrush x:Key="MainViewTextBrush" Color="#ffda02" />
 </ResourceDictionary>
