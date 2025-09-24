@@ -269,6 +269,9 @@
     <Compile Include="Windows\UpdateWindow.xaml.cs">
       <DependentUpon>UpdateWindow.xaml</DependentUpon>
     </Compile>
+    <Compile Include="Windows\PasswordDialogView.xaml.cs">
+      <DependentUpon>PasswordDialogView.xaml</DependentUpon>
+    </Compile>
     <Compile Include="Windows\WindowTools.cs" />
     <SplashScreen Include="SplashScreen.png" />
     <Resource Include="..\..\references\Fonts\*.*">
@@ -558,6 +561,10 @@
       <SubType>Designer</SubType>
     </Page>
     <Page Include="Windows\UpdateWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Windows\PasswordDialogView.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>

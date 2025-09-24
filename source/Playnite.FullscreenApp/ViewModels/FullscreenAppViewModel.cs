@@ -666,10 +666,14 @@ namespace Playnite.FullscreenApp.ViewModels
 
         public void OpenMainMenu()
         {
-            var vm = new MainMenuViewModel(new MainMenuWindowFactory(), this);
-            vm.OpenView();
-            GameListFocused = false;
-            GameListFocused = true;
+            var passwordDialog = new Windows.PasswordDialogView();
+            if (passwordDialog.ShowDialog() == true)
+            {
+                var vm = new MainMenuViewModel(new MainMenuWindowFactory(), this);
+                vm.OpenView();
+                GameListFocused = false;
+                GameListFocused = true;
+            }
         }
 
         public void OpenNotificationsMenu()

@@ -1,4 +1,4 @@
-﻿#Requires -Version 7
+﻿
 
 param(
     # Build configuration
@@ -32,10 +32,11 @@ param(
 )
 
 $ErrorActionPreference = "Stop"
-if (!(Get-InstalledModule "powershell-yaml" -EA 0))
-{
-    Install-Module powershell-yaml
-}
+Import-Module powershell-yaml
+# if (!(Get-InstalledModule "powershell-yaml" -EA 0))
+# {
+#     Install-Module powershell-yaml -Scope CurrentUser
+# }
 
 Set-Location $PSScriptRoot
 & .\common.ps1

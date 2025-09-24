@@ -542,6 +542,7 @@
     <Compile Include="Input\GameController.cs" />
     <Compile Include="Windows\WindowFactory.cs" />
     <Compile Include="Windows\WindowPositionHandler.cs" />
+    <Compile Include="Internal\PasswordManager.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
