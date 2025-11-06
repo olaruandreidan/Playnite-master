@@ -47,9 +47,17 @@ namespace Playnite.FullscreenApp.Controls
                 this.mainModel = mainModel;
                 // Done via event instead of input binding because input binding disables item select on righ-click.
                 PreviewMouseRightButtonUp += GameListItem_MouseRightButtonUp;
+                PreviewMouseLeftButtonUp += GameListItem_MouseLeftButtonUp;
             }
         }
 
+        private void GameListItem_MouseLeftButtonUp(object sender, MouseButtonEventArgs e)
+        {
+            if (mainModel.ActivateSelectedCommand.CanExecute(null))
+            {
+                mainModel.ActivateSelectedCommand.Execute(null);
+            }
+        }
         private void GameListItem_MouseRightButtonUp(object sender, MouseButtonEventArgs e)
         {
             if (mainModel.OpenGameMenuCommand.CanExecute())
