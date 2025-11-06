@@ -15,6 +15,7 @@ namespace Playnite.FullscreenApp.ViewModels
 {
     public partial class FullscreenAppViewModel
     {
+        public RelayCommand NoopCommand { get; private set; }
         public RelayCommand<CancelEventArgs> WindowClosingCommand { get; private set; }
         public RelayCommand<EventArgs> WindowGotFocusCommand { get; private set; }
         public RelayCommand<object> ToggleFullscreenCommand { get; private set; }
@@ -43,6 +44,8 @@ namespace Playnite.FullscreenApp.ViewModels
 
         private void InitializeCommands()
         {
+            NoopCommand = new RelayCommand(() => { });
+
             WindowClosingCommand = new RelayCommand<CancelEventArgs>((a) =>
             {
                 if (!ignoreCloseActions)
