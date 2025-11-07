@@ -39,6 +39,7 @@
 
     <c:WindowBase.InputBindings>
         <KeyBinding Gesture="ALT+ENTER" Command="{Binding ToggleFullscreenCommand}" />
+        <KeyBinding Modifiers="Alt" Key="F4" Command="{Binding NoopCommand}" />
     </c:WindowBase.InputBindings>
 
     <Viewbox>
